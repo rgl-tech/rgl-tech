@@ -55,8 +55,8 @@
 
 ## 📫 Me contacter
 
-* GitHub : https://github.com/rgl-tech
-* Instagram : https://www.instagram.com/rgl___18?igsh=MTJscWtoN2llMnA4bQ==
+* Instagram : https://www.instagram.com/rgl___18
+* Facebook : https://www.facebook.com/rgl.a18
 * e-mail : raoeliarivonygaelandrianina@gmail.com
 
 ---
