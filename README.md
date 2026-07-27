@@ -40,8 +40,8 @@
 
 ## 📫 Contact
 
-- Instagram: @rgl___18
-- Facebook: RGL A18
+- Instagram: https.//www.instagram.com/rgl___18
+- Facebook: https://www.facebook.com/rgl.a18
 - Email: raoeliarivonygaelandrianina@gmail.com
 
 ---
