@@ -1,64 +1,49 @@
-# 👋 Salut, moi c'est Gaël Andrianina
+# 👋 Gaël Andrianina
 
-🎓 Étudiant en L1 PRO à l'ENI (Ecole Nationale de l'Informatique) Madagascar
+### Computer Science Student | ENI Madagascar
 
-💻 Passionné par le développement Web , les bases de données et les nouvelles téchnologies.
+🎓 First-year Professional Bachelor's student at ENI (École Nationale d'Informatique), Madagascar.
 
-🚀 Mon objectif est de devenir développeur logiciel et de créer des applications utiles et performantes.
+💻 Passionate about web development, databases, and emerging technologies.
+
+🚀 My goal is to become a software developer and build useful, efficient, and impactful applications.
 
 ---
 
 ## 🛠️ Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,php,git,github,vscode" />
 </p>
 
 ---
 
-## 📚 Actuellement en apprentissage
+## 📚 Currently Learning
 
-* HTML & CSS avancés
-* Bootstrap
-* JavaScript
-* Python
-* PHP
----
-
-## 📂 Projets
-
-| Projet                | Description            |
-| --------------------- | ---------------------- |
-| 🌐 Portfolio          | Mon site personnel     |
-| 🧮 Calculatrice       | Application JavaScript |
-| 📋 To-Do List         | Gestionnaire de tâches |
-| 🗄️ Gestion Étudiants | Projet base de données |
----
-
-## 📊 Statistiques GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rgl-tech&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rgl-tech&layout=compact)
+- Advanced HTML & CSS
+- Bootstrap
+- JavaScript
+- Python
+- PHP
 
 ---
 
-## 🌍 À propos de moi
+## 🌍 About Me
 
-* 🇲🇬 Madagascar
-* 🎓 Étudiant à l'ENI
-* 💻 Développement Web
-* 🎵 Beatmaking & DJ
-* 📚 Toujours en train d'apprendre
-
----
-
-## 📫 Me contacter
-
-* Instagram : https://www.instagram.com/rgl___18
-* Facebook : https://www.facebook.com/rgl.a18
-* e-mail : raoeliarivonygaelandrianina@gmail.com
+- 🇲🇬 Based in Madagascar
+- 🎓 Computer Science Student at ENI
+- 💻 Interested in Web Development
+- 🎵 Beatmaking & DJing
+- 📚 Lifelong Learner
 
 ---
 
-> "La réussite se compte en années , les défaites en heures."
+## 📫 Contact
+
+- Instagram: @rgl___18
+- Facebook: RGL A18
+- Email: raoeliarivonygaelandrianina@gmail.com
+
+---
+
+> "Success is measured in years, failures in hours."
