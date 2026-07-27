@@ -37,9 +37,9 @@
 
 ## 📊 Statistiques GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rgl-tech\&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rgl-tech&show_icons=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rgl-tech\&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rgl-tech&layout=compact)
 
 ---
 
