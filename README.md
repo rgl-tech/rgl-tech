@@ -2,7 +2,7 @@
 
 🎓 Étudiant en L1 PRO à l'ENI (Ecole Nationale de l'Informatique) Madagascar
 
-💻 Passionné par le développement Web ainsi , les bases de données et les nouvelles téchnologies.
+💻 Passionné par le développement Web , les bases de données et les nouvelles téchnologies.
 
 🚀 Mon objectif est de devenir développeur logiciel et de créer des applications utiles et performantes.
 
